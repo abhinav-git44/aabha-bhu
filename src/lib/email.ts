@@ -2,7 +2,7 @@ import { Resend } from 'resend'
 import type { Booking } from '@/types'
 import { format } from 'date-fns'
 
-const resend = new Resend(process.env.RESEND_API_KEY)
+const getResend = () => new Resend(process.env.RESEND_API_KEY)
 
 const FROM  = 'AABHA BHU Guest House <noreply@aabhabhuguesthouse.in>'
 const BRAND = { primary: '#800020', gold: '#C9A84C', cream: '#FDF8F3' }
@@ -140,7 +140,7 @@ export async function sendBookingConfirmation(booking: Booking & { rooms?: { roo
     </p>
   `
 
-  return resend.emails.send({
+  return getResend().emails.send({
     from:    FROM,
     to:      booking.guest_email,
     subject: `✅ Booking Confirmed — ${booking.booking_ref} | AABHA BHU Guest House`,
@@ -167,7 +167,7 @@ export async function sendBookingPending(booking: Booking) {
     </p>
   `
 
-  return resend.emails.send({
+  return getResend().emails.send({
     from:    FROM,
     to:      booking.guest_email,
     subject: `⏳ Payment Pending — ${booking.booking_ref} | AABHA BHU`,
@@ -188,7 +188,7 @@ export async function sendBookingCancellation(booking: Booking) {
     </p>
   `
 
-  return resend.emails.send({
+  return getResend().emails.send({
     from:    FROM,
     to:      booking.guest_email,
     subject: `❌ Booking Cancelled — ${booking.booking_ref} | AABHA BHU`,
