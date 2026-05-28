@@ -149,7 +149,7 @@ export default function GuestsPage() {
         <section>
           <div className="flex items-center gap-2 mb-3">
             <LogIn size={16} className="text-blue-600" />
-            <h2 className="font-semibold text-gray-700 text-sm">Today's Arrivals ({arrivals.length})</h2>
+            <h2 className="font-semibold text-gray-700 text-sm">Today&apos;s Arrivals ({arrivals.length})</h2>
           </div>
           <div className="space-y-3">
             {arrivals.map(b => (
@@ -170,7 +170,7 @@ export default function GuestsPage() {
         <section>
           <div className="flex items-center gap-2 mb-3">
             <LogOut size={16} className="text-amber-600" />
-            <h2 className="font-semibold text-gray-700 text-sm">Today's Departures ({departures.length})</h2>
+            <h2 className="font-semibold text-gray-700 text-sm">Today&apos;s Departures ({departures.length})</h2>
           </div>
           <div className="space-y-3">
             {departures.map(b => (

@@ -65,7 +65,7 @@ export default function AboutSection() {
 
             <h2 className="heading-serif text-4xl md:text-5xl text-primary mt-3 mb-2 leading-tight">
               A Legacy of Hospitality <br />
-              <em className="not-italic gradient-text-gold">at BHU's Heart</em>
+              <em className="not-italic gradient-text-gold">at BHU&apos;s Heart</em>
             </h2>
 
             <div className="luxury-divider max-w-[160px] mt-1 mb-6">

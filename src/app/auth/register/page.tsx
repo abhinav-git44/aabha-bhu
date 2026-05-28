@@ -58,7 +58,7 @@ export default function RegisterPage() {
           </div>
           <h1 className="heading-serif text-3xl text-primary font-bold mb-3">Check Your Email!</h1>
           <p className="text-gray-600 text-sm leading-relaxed mb-6">
-            We've sent a confirmation link to your email address.
+            We&apos;ve sent a confirmation link to your email address.
             Click the link to activate your account and start booking.
           </p>
           <Link
