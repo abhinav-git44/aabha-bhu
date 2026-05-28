@@ -141,7 +141,7 @@ export default async function DashboardPage() {
                     <div className="flex-1 min-w-0">
                       <div className="flex flex-wrap items-center gap-2 mb-1">
                         <span className="font-bold text-gray-800 text-sm">
-                          Room {booking.rooms?.room_number} — {booking.rooms?.room_categories?.name}
+                          Room {booking.rooms?.[0]?.room_number} — {booking.rooms?.[0]?.room_categories?.[0]?.name}
                         </span>
                         <StatusBadge status={booking.status as BookingStatus} />
                       </div>
