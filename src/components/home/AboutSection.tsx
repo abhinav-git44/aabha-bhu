@@ -47,7 +47,7 @@ export default function AboutSection() {
                 ))}
               </div>
               <p className="text-gray-700 text-xs leading-relaxed italic font-serif">
-                "The warmth of BHU's culture comes alive in every corner of this guest house."
+                &quot;The warmth of BHU&apos;s culture comes alive in every corner of this guest house.&quot;
               </p>
               <p className="text-primary text-xs font-semibold mt-2">— Prof. Sharma, IIT Delhi</p>
             </div>
@@ -74,10 +74,10 @@ export default function AboutSection() {
 
             <div className="space-y-4 text-gray-600 text-sm leading-7">
               <p>
-                <strong className="text-primary font-semibold">AABHA BHU Guest House</strong> stands as a proud emblem of Banaras Hindu University's spirit of scholarly excellence and warm Indian hospitality. Located within the serene 1,300-acre campus of one of Asia's largest residential universities, we have been a cherished haven for academics, researchers, and distinguished guests for over two decades.
+                <strong className="text-primary font-semibold">AABHA BHU Guest House</strong> stands as a proud emblem of Banaras Hindu University&apos;s spirit of scholarly excellence and warm Indian hospitality. Located within the serene 1,300-acre campus of one of Asia&apos;s largest residential universities, we have been a cherished haven for academics, researchers, and distinguished guests for over two decades.
               </p>
               <p>
-                Our guest house is thoughtfully designed to reflect the timeless grandeur of Varanasi — the world's oldest living city — while offering every modern comfort you would expect from a premium hospitality establishment. From the moment you step in, the subtle fragrance of sandalwood, the gentle sounds of campus life, and the warmth of our staff welcome you like family.
+                Our guest house is thoughtfully designed to reflect the timeless grandeur of Varanasi — the world&apos;s oldest living city — while offering every modern comfort you would expect from a premium hospitality establishment. From the moment you step in, the subtle fragrance of sandalwood, the gentle sounds of campus life, and the warmth of our staff welcome you like family.
               </p>
               <p>
                 Whether you are attending a conference, visiting a loved one on campus, or simply exploring the cultural and spiritual heritage of Kashi — AABHA BHU is your perfect base.

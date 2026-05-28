@@ -104,7 +104,7 @@ export default function TestimonialsSection() {
             key={active}
             className="font-serif text-lg md:text-xl text-gray-700 leading-relaxed mb-8 italic animate-fade-in"
           >
-            "{t.review}"
+            &quot;{t.review}&quot;
           </blockquote>
 
           {/* Guest info */}
