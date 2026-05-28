@@ -16,7 +16,6 @@ type FormData = z.infer<typeof schema>
 
 export default function AdminLoginPage() {
   const router   = useRouter()
-  const supabase = createClient()
   const [showPwd, setShowPwd] = useState(false)
   const [error,   setError]   = useState('')
 
@@ -26,6 +25,7 @@ export default function AdminLoginPage() {
 
   async function onSubmit(data: FormData) {
     setError('')
+    const supabase = createClient()
     const { error: authErr } = await supabase.auth.signInWithPassword({
       email:    data.email,
       password: data.password,

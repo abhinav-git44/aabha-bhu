@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server'
 import { createAdminClient } from '@/lib/supabase/server'
 
+export const dynamic = 'force-dynamic'
+
 /** GET /api/rooms
  *  Public — returns all available rooms with their categories.
  *  Optional query params: ?category=Deluxe&featured=true

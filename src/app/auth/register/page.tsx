@@ -2,17 +2,13 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
-import { useRouter } from 'next/navigation'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
-import { Eye, EyeOff, UserPlus, Mail, Lock, User, Phone, AlertCircle, CheckCircle2 } from 'lucide-react'
+import { Eye, EyeOff, UserPlus, Mail, Lock, User, AlertCircle, CheckCircle2 } from 'lucide-react'
 import { createClient } from '@/lib/supabase/client'
 import { registerSchema, type RegisterInput } from '@/lib/validations'
 
 export default function RegisterPage() {
-  const router   = useRouter()
-  const supabase = createClient()
-
   const [showPwd,    setShowPwd]    = useState(false)
   const [showConfirm, setShowConfirm] = useState(false)
   const [authError,  setAuthError]  = useState('')
@@ -24,6 +20,7 @@ export default function RegisterPage() {
 
   async function onSubmit(data: RegisterInput) {
     setAuthError('')
+    const supabase = createClient()
 
     const { error } = await supabase.auth.signUp({
       email:    data.email,
